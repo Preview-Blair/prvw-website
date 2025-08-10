@@ -1,0 +1,106 @@
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+    color: #333;
+}
+
+/* Home Section */
+#home {
+    text-align: center;
+    padding: 100px 0;
+}
+
+.logo-container img {
+    width: 150px;
+    height: auto;
+    transition: transform 1s ease-in-out;
+}
+
+/* Competencies & Industries Section */
+#competencies-industries {
+    display: flex;
+    justify-content: center;
+    padding: 50px 0;
+}
+
+#competencies-industries .container {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+}
+
+#competencies-industries .competencies, 
+#competencies-industries .industries {
+    width: 45%;
+}
+
+#competencies-industries h2 {
+    margin-bottom: 20px;
+}
+
+#competencies-industries ul {
+    list-style-type: none;
+}
+
+#competencies-industries ul li {
+    margin: 5px 0;
+}
+
+/* Team Section */
+#founding-team {
+    background-color: #f4f4f4;
+    padding: 50px 0;
+    text-align: center;
+}
+
+#founding-team h2 {
+    margin-bottom: 40px;
+}
+
+.team-members {
+    display: flex;
+    justify-content: space-around;
+}
+
+.team-member {
+    width: 30%;
+    text-align: center;
+}
+
+.team-member img {
+    width: 100%;
+    height: auto;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.team-member h3 {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+/* Animation for Flip and Color Change */
+.flipped {
+    background-color: #004d26;
+    color: #fff;
+}
+
+.flipped #competencies-industries h2, 
+.flipped #competencies-industries ul {
+    color: #fff;
+}
+
+#logo {
+    transform: rotate(0deg);
+}
+
+.flipped #logo {
+    transform: rotate(180deg);
+}
